@@ -15,4 +15,4 @@ The application has protections against (error - handling):
 2. Square root of a negative number
 3. Entering wrong operation
 
-This application runs in a constant loop, where closing the shell/terminal terminates the application. 
+This application runs in a constant loop, where closing the shell/terminal terminates the application
